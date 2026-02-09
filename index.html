@@ -1,0 +1,371 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Portfolio - Khawla EDDAOUDI</title>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+
+  <!-- Icons (Font Awesome) -->
+  <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+    integrity="sha512-DTOQO9RWCH3ppGqcWaEA1BIZOC6xxalwEsw9c2QQeAIftl+Vegovlnee1c9QX4TctnWMn13TZye+giMm8e2LwA=="
+    crossorigin="anonymous"
+    referrerpolicy="no-referrer"
+  />
+
+  <!-- Devicon (logos des technologies) -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.15.1/devicon.min.css" />
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- HEADER / NAV -->
+  <header class="header">
+    <div class="container header-inner">
+      <div class="logo">
+        <span class="logo-mark">K</span>
+        <span class="logo-text">Khawla <span>EDDAOUDI</span></span>
+      </div>
+
+      <nav class="nav" id="nav">
+        <a href="#accueil">Accueil</a>
+        <a href="#apropos">À propos</a>
+        <a href="#competences">Compétences</a>
+        <a href="#projets">Projets</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <button class="nav-toggle" id="nav-toggle" aria-label="Ouvrir le menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- ACCUEIL -->
+  <section id="accueil" class="section hero">
+    <div class="container hero-inner">
+      <div class="hero-text">
+        <p class="hero-subtitle">Elève ingénieure informatique</p>
+        <h1>
+          Khawla <span>EDDAOUDI</span>
+        </h1>
+        <p class="hero-role">
+          Ingénieure en transformation digitale et systèmes d'informations.
+        </p>
+
+        <div class="hero-actions">
+          <a href="#projets" class="btn primary">Voir mes projets</a>
+          <a href="#contact" class="btn ghost">Me contacter</a>
+        </div>
+
+        <div class="hero-socials">
+          <a href="https://linkedin.com/in/khaoula-eddaoudi-b4178332a" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
+            <i class="fab fa-linkedin"></i>
+          </a>
+          <a href="https://github.com/khawla1611" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
+            <i class="fab fa-github"></i>
+          </a>
+        </div>
+      </div>
+
+      <div class="hero-card">
+        <div class="hero-badge">Ingénieure en formation</div>
+        <h2>Transformation digitale & SI</h2>
+        <p>
+          Passionnée par le développement web full stack et la conception de systèmes
+          d'information performants et orientés métier.
+        </p>
+        <div class="hero-highlight">
+          <span>+5</span>
+          <p>Applications web réalisées (gestion, location, e-commerce, tâches, sinistres...)</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- A PROPOS -->
+  <section id="apropos" class="section">
+    <div class="container">
+      <h2 class="section-title">À propos</h2>
+      <p class="section-intro">
+        Je suis <strong>Khаwla EDDAOUDI</strong>, élève ingénieure en transformation digitale et
+        systèmes d'informations, avec une forte appétence pour le développement full stack et
+        la conception de solutions digitales adaptées aux besoins métiers.
+      </p>
+
+      <div class="grid two-cols">
+        <div class="card">
+          <h3>Parcours scolaire</h3>
+          <ul class="timeline">
+            <li>
+              <h4>UPF (Université Privée de Fès) – Campus Rabat</h4>
+              <p>2021 - 2025 : 3ᵉ année cycle d'ingénieur en transformation digitale et systèmes d'informations.</p>
+            </li>
+            <li>
+              <h4>Lycée Essemara</h4>
+              <p>2020 - 2021 : Baccalauréat libre Scientifique (Sciences Physiques).</p>
+            </li>
+            <li>
+              <h4>Lycée Salama El Msdeq</h4>
+              <p>2019 - 2020 : Baccalauréat Scientifique (Sciences de la Vie et de la Terre).</p>
+            </li>
+          </ul>
+        </div>
+
+        <div class="card">
+          <h3>Profil</h3>
+          <p>
+            Développeuse full stack avec une bonne maîtrise des technologies back-end et front-end,
+            je conçois et développe des applications web robustes, ergonomiques et sécurisées.
+          </p>
+          <p>
+            J’accorde une attention particulière à la qualité du code, à l’architecture logicielle
+            et à l’expérience utilisateur afin de livrer des solutions fiables et pérennes.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- COMPETENCES -->
+  <section id="competences" class="section section-alt">
+    <div class="container">
+      <h2 class="section-title">Compétences</h2>
+
+      <div class="grid three-cols skills-grid">
+        <div class="card">
+          <h3>Langages de programmation</h3>
+          <ul class="skills-list">
+            <li><i class="devicon-python-plain colored"></i> Python</li>
+            <li><i class="devicon-mysql-plain colored"></i> SQL</li>
+            <li><i class="devicon-cplusplus-plain colored"></i> C++</li>
+            <li><i class="devicon-java-plain colored"></i> Java</li>
+            <li><i class="devicon-javascript-plain colored"></i> JavaScript</li>
+            <li><i class="devicon-php-plain colored"></i> PHP</li>
+            <li><i class="devicon-html5-plain colored"></i> HTML5</li>
+            <li><i class="devicon-css3-plain colored"></i> CSS3</li>
+          </ul>
+        </div>
+
+        <div class="card">
+          <h3>Frameworks & bibliothèques</h3>
+          <ul class="skills-list">
+            <li><i class="devicon-react-original colored"></i> React.js</li>
+            <li><i class="devicon-spring-plain colored"></i> Spring Boot</li>
+            <li><i class="devicon-bootstrap-plain colored"></i> Bootstrap</li>
+          </ul>
+
+          <h3>Bases de données</h3>
+          <ul class="skills-list">
+            <li><i class="devicon-mysql-plain colored"></i> MySQL</li>
+            <li><i class="devicon-oracle-original colored"></i> Oracle</li>
+          </ul>
+        </div>
+
+        <div class="card">
+          <h3>Systèmes & Méthodes</h3>
+          <ul class="skills-list">
+            <li><i class="devicon-linux-plain colored"></i> UNIX</li>
+            <li><i class="devicon-windows8-original colored"></i> Windows</li>
+          </ul>
+
+          <h3>Méthodes de conception</h3>
+          <ul class="skills-list">
+            <li>MERISE</li>
+            <li>UML</li>
+          </ul>
+
+          <h3>Outils & Design</h3>
+          <ul class="skills-list">
+            <li><i class="devicon-visualstudio-plain colored"></i> Visual Studio Code</li>
+            <li>Canva</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROJETS -->
+  <section id="projets" class="section">
+    <div class="container">
+      <h2 class="section-title">Projets</h2>
+      <p class="section-intro">
+        Quelques applications web réalisées durant mes expériences académiques et professionnelles.
+        Tu pourras remplacer les images de prévisualisation par les captures d’écran réelles de tes projets.
+      </p>
+
+      <div class="grid projects-grid">
+        <!-- Projet 1 -->
+        <article class="card project-card">
+          <div class="project-image">
+            <!-- Remplace `images/projet-documents.png` par ton propre screenshot -->
+            <img src="images/projet-documents.png" alt="Application web de gestion des documents et des courriers" />
+          </div>
+          <div class="project-content">
+            <h3>DÉVELOPPEUSE FULL STACK | AREF Rabat-Salé-Kénitra</h3>
+            <p class="project-title">Application web de gestion des documents et des courriers</p>
+            <p>
+              Développement d’une application web permettant la gestion, l’archivage, la consultation,
+              le suivi et la recherche des documents et courriers au sein de l’Académie Régionale
+              d’Éducation et de Formation de Rabat-Salé-Kénitra.
+            </p>
+            <p class="project-tech">
+              Technologies utilisées : <strong>PHP, MySQL, HTML, CSS, JavaScript</strong>
+            </p>
+          </div>
+        </article>
+
+        <!-- Projet 2 -->
+        <article class="card project-card">
+          <div class="project-image">
+            <!-- Remplace par le screenshot réel -->
+            <img src="images/projet-sinistres.png" alt="Application web d'inspection des sinistres à distance" />
+          </div>
+          <div class="project-content">
+            <h3>DÉVELOPPEUSE FULL STACK | RMA (Royale Marocaine d’Assurance)</h3>
+            <p class="project-title">Application web d’inspection des sinistres à distance</p>
+            <p>
+              Conception et développement d’une application web permettant aux clients de RMA
+              de réaliser à distance l’inspection de leur sinistre, sans déplacement ni
+              intervention immédiate d’un expert. L’application facilite la collecte d’informations
+              et d’images nécessaires à l’expertise.
+            </p>
+            <p class="project-tech">
+              Technologies utilisées : <strong>Java, Spring Boot, MySQL</strong>
+            </p>
+          </div>
+        </article>
+
+        <!-- Projet 3 -->
+        <article class="card project-card">
+          <div class="project-image">
+            <img src="images/projet-location-voiture.png" alt="Application web de location de voiture" />
+          </div>
+          <div class="project-content">
+            <h3>Application web de location de voiture</h3>
+            <p>
+              Réalisation d’une plateforme de location de véhicules permettant aux clients
+              de réserver facilement une voiture en ligne et aux agences de gérer
+              les véhicules, les réservations et les profils utilisateurs.
+            </p>
+            <p class="project-tech">
+              Technologies utilisées : <strong>Java, Spring Boot, MySQL</strong>
+            </p>
+          </div>
+        </article>
+
+        <!-- Projet 4 -->
+        <article class="card project-card">
+          <div class="project-image">
+            <img src="images/projet-gestion-taches.png" alt="Application web de gestion de tâches et de projets" />
+          </div>
+          <div class="project-content">
+            <h3>Application web de gestion de tâches et de projets</h3>
+            <p>
+              Développement d’une application permettant à une entreprise de gérer et distribuer
+              facilement les tâches pour chaque employé, avec un système simple de gestion
+              des présences et du suivi des projets.
+            </p>
+            <p class="project-tech">
+              Technologies utilisées : <strong>PHP, HTML, CSS, JavaScript, Bootstrap, MySQL</strong>
+            </p>
+          </div>
+        </article>
+
+        <!-- Projet 5 -->
+        <article class="card project-card">
+          <div class="project-image">
+            <img src="images/projet-ecommerce-artisanal.png" alt="Site web de vente en ligne de produits artisanaux" />
+          </div>
+          <div class="project-content">
+            <h3>Site web de vente en ligne de produits artisanaux</h3>
+            <p>
+              Conception et réalisation d’un site e-commerce dédié à la vente de produits artisanaux,
+              mettant en avant les artisans et offrant une expérience d’achat fluide et sécurisée
+              aux utilisateurs.
+            </p>
+            <p class="project-tech">
+              Technologies utilisées : <strong>PHP, MySQL, HTML, CSS, JavaScript</strong>
+            </p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact" class="section section-alt">
+    <div class="container">
+      <h2 class="section-title">Contact</h2>
+
+      <div class="grid two-cols contact-grid">
+        <div class="card contact-info">
+          <h3>Coordonnées</h3>
+          <ul>
+            <li>
+              <i class="fas fa-phone"></i>
+              <span>+212 6 19 06 60 94</span>
+            </li>
+            <li>
+              <i class="fas fa-envelope"></i>
+              <span>eddaoudi.cnh@gmail.com</span>
+            </li>
+            <li>
+              <i class="fab fa-linkedin"></i>
+              <a href="https://linkedin.com/in/khaoula-eddaoudi-b4178332a" target="_blank" rel="noopener noreferrer">
+                linkedin.com/in/khaoula-eddaoudi-b4178332a
+              </a>
+            </li>
+            <li>
+              <i class="fab fa-github"></i>
+              <a href="https://github.com/khawla1611" target="_blank" rel="noopener noreferrer">
+                github.com/khawla1611
+              </a>
+            </li>
+          </ul>
+        </div>
+
+        <div class="card contact-form-card">
+          <h3>Écrivez-moi</h3>
+          <form class="contact-form" id="contact-form">
+            <div class="form-group">
+              <label for="name">Nom complet</label>
+              <input type="text" id="name" name="name" placeholder="Votre nom" required />
+            </div>
+            <div class="form-group">
+              <label for="email">Email</label>
+              <input type="email" id="email" name="email" placeholder="votre.email@example.com" required />
+            </div>
+            <div class="form-group">
+              <label for="message">Message</label>
+              <textarea id="message" name="message" rows="4" placeholder="Votre message..." required></textarea>
+            </div>
+            <button type="submit" class="btn primary full-width">Envoyer</button>
+            <p class="form-feedback" id="form-feedback"></p>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <p>© <span id="year"></span> Khawla EDDAOUDI. Tous droits réservés.</p>
+      <div class="footer-links">
+        <a href="#accueil">Haut de page</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
+
+
